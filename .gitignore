@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+build/
+install/
+log/
+.vscode/
+.idea/
+.DS_Store
+*.bag
+*.bag.active
